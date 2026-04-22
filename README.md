@@ -90,7 +90,7 @@ Press **Q** or **ESC** to quit.
 | Hand low | Dimmed |
 
 ---
-
+*only works with right back hand.
 ## How It Works
 
 ```
